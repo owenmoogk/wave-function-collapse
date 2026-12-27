@@ -1,7 +1,6 @@
 {
   "name": "wave-function-collapse",
   "homepage": "https://owenmoogk.github.io/wave-function-collapse",
-  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,10 +9,7 @@
     "preview": "vite preview",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "yarn lint && yarn typecheck",
-    "ver:major": "git pull && yarn version --major && git push && git push --tags",
-    "ver:minor": "git pull && yarn version --minor && git push && git push --tags",
-    "ver:patch": "git pull && yarn version --patch && git push && git push --tags"
+    "test": "yarn lint && yarn typecheck"
   },
   "dependencies": {
     "@mantine/core": "^8.2.1",
